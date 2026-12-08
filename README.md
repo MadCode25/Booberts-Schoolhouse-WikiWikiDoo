@@ -1,2 +1,2 @@
-# Booberts-Schoolhouse-WikiWikiDoo
-Boobert's Schoolhouse's Wiki. WikiWikiDoo (:
+# The Wiki
+This is the Wiki page of Boobert's Schoolhouse.
